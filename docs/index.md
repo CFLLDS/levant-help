@@ -39,6 +39,7 @@ How to run a working session: who to contact, how to prepare, how to make contac
 | Send a resident their summary | [Evidence and the resident summary](giving-advice/evidence-and-resident-summary.md) |
 | Understand a card or a number | [What the figures mean](giving-advice/what-the-figures-mean.md) |
 | Find the matching part of my Level 3 course | [Where this sits in your Level 3](giving-advice/course-map.md) |
+| Record the hours I worked this week | [Record your time](giving-advice/my-time.md) |
 
 ## Households and visits
 
