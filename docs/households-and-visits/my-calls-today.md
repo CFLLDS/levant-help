@@ -21,7 +21,18 @@ A household does not appear while it is on a check (see [Greyed-out households](
 3. Open **What to say** for the call script.
 4. If there is a list headed **AI-suggested talking points — check before using**, treat it as ideas only. Check each point against what you know before you say it.
 5. **Visit brief** opens a one-page summary of the home, useful if you book a visit.
-6. Ring the client from Charitylog.
+6. Ring the client. If the card shows a phone number, you can tap it to ring. Otherwise ring from Charitylog.
+
+## Time the call
+
+The card times each call, so your time on calls is measured rather than guessed.
+
+- Tapping the phone number on the card starts the timer.
+- If you ring from Charitylog, select **Start call timer** as you dial.
+- Select **Stop timer** when you hang up, or just select **Save**, which stops it for you.
+- Started it by mistake? Select **Stop timer**, then **Clear**.
+
+After you save, the card shows the call length. If you forget to start the timer, the call is still saved, just without a length. If the timer has been left running for hours, the reading is not used and the card tells you so; the call is still saved.
 
 ## Record what happened
 
