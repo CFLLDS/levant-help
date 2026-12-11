@@ -58,6 +58,6 @@ If the chat does not load, or you would rather talk to a person, contact your pr
 |---|---|
 | "Working out this home's figures" | Wait. It can take up to 30 seconds |
 | "You don't have access to this" | Ask your coordinator to add the household to your access. Signing in again will not help |
-| "These figures were last recalculated on..." | The overnight update has not run. Follow the wording in the banner |
+| "Readings are delayed on our side since..." | Our overnight update has not run. The homes are not at fault and keep their last status. Follow the wording in the banner |
 | "Check-in texting isn't switched on yet" | Texting has not been set up for your organisation. Phone in its place |
 | "Blocked: a red welfare flag needs a call" | Use **Contact** and ring the household |

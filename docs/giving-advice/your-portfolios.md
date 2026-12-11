@@ -22,9 +22,25 @@
     Select a household to open its advice file. That's where we'll go next.
 
 
+## Today
+
+Levant opens on **Today**: the calls to make today, across every portfolio you can see, most urgent first. Welfare comes first, then call backs that are due, meter and supply faults, outreach calls, the visits and check-ins also due, deals ending, winter checks and high usage.
+
+- **Yours** are homes you took, homes on your outreach cases, or homes where you recorded the last visit. **Nobody's yet** have no owner. **With the rest of the team** is folded away.
+- **Call** opens the household on its Call tab. **Take** makes the home yours. **Not today** moves it to tomorrow. Both can be undone for a few seconds. A red welfare flag cannot be put off.
+- Under the Call tab, **After the call** records what happened:
+    - **Spoke, all well**: logged as a funded call. The home leaves Today until something new comes up.
+    - **Spoke, concern**: logged as a funded call. Say what the concern is; the home stays on Today.
+    - **No answer**: logged for the record but not for the funder, and it does not count as reaching a household with a welfare flag. The home comes back the next working day. After three in a row, Today suggests a letter or a visit.
+    - **Call back on**: pick a day; the home comes back then.
+    - **Not today**: nothing is logged; it comes back tomorrow.
+- After saving, **Next home** opens the next call on Today. The J and K keys do the same.
+
+**All portfolios**, at the top right of Today, opens the list of portfolios.
+
 ## The portfolios page
 
-When you open the portal you see one card for each organisation whose households are in your care. Each card shows the energy used on the last full day, that day's spend, and the number of households.
+**All portfolios** lists each organisation whose households are in your care. Each card shows the energy used on the last full day, that day's spend, and the number of households.
 
 Select **Open portfolio** to see the households.
 
@@ -43,6 +59,7 @@ Select **Open portfolio** to see the households.
 - **All**
 - **Welfare**: something in the pattern of use suggests checking the person is all right
 - **High usage**: using noticeably more than similar homes nearby, or more than usual
+- **Winter check**: the home has always been heated at a low level, so it is worth one visit or call each winter (October to March)
 - **Tariff**: a cheaper tariff looks worth a review, a fixed deal is ending, or the tariff has not been confirmed
 - **Needs data**: readings have stopped or are running behind, or the household has only just joined
 - **Settled**: nothing needs you today
@@ -66,10 +83,11 @@ The status at the top reads as follows. Where more than one applies, the card sh
 | Shown as | Meaning | What to do |
 |---|---|---|
 | **No data for 12 days** | No readings have arrived for 10 days or more | Check the supply. Any welfare finding underneath is the last known state |
-| **Welfare — worth a call today** | A red welfare flag | Ring today. See [Who to contact first](who-to-contact-first.md) |
-| **Welfare — worth a check** | An amber welfare flag | A friendly call soon |
+| **Welfare: worth a call today** | A red welfare flag | Ring today. See [Who to contact first](who-to-contact-first.md) |
+| **Welfare: worth a check** | An amber welfare flag | A friendly call soon |
 | **Meter behind** | Readings are a few days late | Usually catches up by itself. Keep an eye on it |
-| **High usage — worth a check** | Using more than similar homes nearby | A supportive conversation about what is running |
+| **High usage: worth a check** | Using more than similar homes nearby | A supportive conversation about what is running |
+| **Winter check: worth a call** | The home has always been heated at a low level, so the welfare checks do not flag it | One visit or call this winter. Log it and the card clears until next October |
 | **Tariff worth reviewing** | A cheaper tariff looks available | Look at the Call tab before you raise it |
 | **Onboarding** | The household has just joined and its readings are still loading | Nothing yet |
 | **Settled** | No concerns from the latest data | Nothing today |

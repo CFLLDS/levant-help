@@ -44,9 +44,13 @@ Choose the **Call outcome**:
 | Voicemail | The same as No answer |
 | Book a visit | Fill in **Visit date and time** and **Visiting adviser**. The visit goes into the diary |
 | Spoke – no visit needed | The call is recorded and no visit is booked |
-| Declined | The household is not contacted again. It can be reopened if they change their mind |
-| Opted out | The household is not contacted again about this service |
+| Declined | The household is not contacted again. It can be reopened if they change their mind. Choose **Why they said no** |
+| Opted out | The household is not contacted again about this service. Choose **Why they said no** |
 | Wrong phone number | The household leaves the call list until the number is put right in Charitylog |
+
+When someone declines or opts out, **Why they said no** must be filled in: doesn't need help (managing fine), not interested, not now, already has help (for example family have sorted it), doesn't want a home visit, worried it's a scam, didn't get or remember the letter, or other. Pick the closest. Don't record anything about their health. The reasons are counted each week so the team can see if a pattern is building, for example a run of people who don't remember the letter.
+
+If you get voicemail, open **If you get voicemail** on the call card for what to say. Keep it short and leave nothing personal, as someone else may hear it. Then save the outcome as **Voicemail**.
 
 Tick **Energy advice given on this call** if you gave advice on the phone. Only tick it when you did.
 

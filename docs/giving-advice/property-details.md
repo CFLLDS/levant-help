@@ -51,7 +51,8 @@ Under each fuel a label says what kind of tariff it is:
 | Shown as | Meaning | What to do |
 |---|---|---|
 | **on the price cap** | The price changes every quarter without notice | Worth raising when the cap is about to change |
-| **on a deal** | Cheaper than the cap and protected until the deal ends | Check when it ends. See **Current tariff** below |
+| **below the cap** | Cheaper than the cap over a year at this home's usage. The note says whether it is a fixed deal (protected until it ends) or a variable tariff (can change), when we know | If fixed, check when it ends. See **Current tariff** below |
+| **level with the cap** | Within about £10 a year of the cap at this home's usage | Nothing to chase on price alone |
 | **above the cap** | Paying more than the price cap | Worth a conversation about the options |
 | **time-of-use** | The price depends on the time of day, so it cannot be compared with the cap | Look at when the home uses its energy |
 
