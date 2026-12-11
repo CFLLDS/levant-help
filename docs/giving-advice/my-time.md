@@ -13,7 +13,7 @@ The portal knows what you did and when. It rarely knows how long it took. So eve
 | The portal suggests | From | How long it suggests |
 |---|---|---|
 | **Home visit** | Visits in the diary with your name on them | Your usual visit length |
-| **Calls** | Calls you logged that day, one line for each funder | 10 minutes for a call that was answered, 3 for one that was not |
+| **Calls** | Calls you logged that day, one line for each funder | The measured length of each call you timed on the call card. For a call that was not timed, 10 minutes if it was answered and 3 if it was not |
 | **Travel** | The visits you had that day | Your usual travel time for each journey. It is an estimate, not a measured distance |
 
 You always add these yourself, because the portal cannot see them:
