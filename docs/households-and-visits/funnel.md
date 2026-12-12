@@ -4,6 +4,10 @@
 
 This tab is for Energy Confidence Dorset outreach. Everything is counted by household, not by Charitylog record, and shows numbers only.
 
+## Waiting for a first conversation
+
+At the top: every enquiry that is due soon or has missed the response standard, households with no heating first. See [Answer enquiries on time](answer-enquiries-on-time.md).
+
 ## The household funnel
 
 The seven stages at the top are the same counts that go to the steering group, and the same ones the assistant gives when asked about the funnel. They come from one place, so they always agree.

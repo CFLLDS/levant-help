@@ -19,6 +19,11 @@ Withdrawn and cancelled cases are listed too, so you can find one to remove its 
 | Field | Meaning |
 |---|---|
 | Status | Where the case is in its journey, for example consent given or live |
+| Stage | Received, in contact, assessed or closed |
+| Received | When the enquiry came in |
+| First two-way contact | When one of the team first spoke with the household. Letters, texts and unanswered calls do not count |
+| Response | How long the household waited, or has waited so far, for that first conversation, and whether it is on time. See [Answer enquiries on time](answer-enquiries-on-time.md) |
+| Urgent | Whether the household has no heating right now, with a button to mark or clear it |
 | Phone and Preferred contact | How the resident asked to be contacted. Always use their preferred route first |
 | Next visit, or Last appointment | The next booked visit, with date, time, type and adviser. When nothing is still to come it says **Last appointment** and shows the most recent one. "None booked" means there has never been one |
 | Appointment letter | Whether the letter has been delivered |
