@@ -14,3 +14,5 @@ People who ring the Energy Confidence phone line (01305 231380) or fill in the w
 Use the **Show** list to see calls already done, and **Days** to look further back.
 
 A call back marked **No heating right now.** is urgent. Ring that person first.
+
+Every call back is on a clock: speak with the person within 2 working days, or the same working day when they have no heating. When you link a call back to a case, the clock moves to the case and keeps its start time, and a no heating call back makes the case urgent. See [Answer enquiries on time](answer-enquiries-on-time.md).
