@@ -54,7 +54,7 @@ Choose the **Call outcome**:
 
 | Call outcome | What happens next |
 |---|---|
-| No answer | The next try is put on the list for the next working day. After three unanswered calls the household is closed as **Closed – unreachable** |
+| No answer | The next try goes on the list for a later day, in a part of the day nobody has tried yet. After three tries at different times, the household moves to **No answer: letter to approve**. See [When nobody answers](when-nobody-answers.md) |
 | Voicemail | The same as No answer |
 | Book a visit | Fill in **Visit date and time** and **Visiting adviser**. The visit goes into the diary |
 | Spoke – no visit needed | The call is recorded and no visit is booked |
