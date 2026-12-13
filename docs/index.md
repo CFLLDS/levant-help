@@ -56,6 +56,12 @@ The page where day-to-day housekeeping happens. Start with the [tour of the page
 | See which homes are not sending data | [Check consent](households-and-visits/check-consent.md) |
 | Stop working with a household | [End a case](households-and-visits/end-a-case.md) |
 
+## Signing in
+
+| I want to | Guide |
+|---|---|
+| Add a code from my phone to my sign-in | [Set up your sign-in app](signing-in/sign-in-app.md) |
+
 ## Need a hand?
 
 If something here does not match what you see on screen, or you are stuck, contact your programme coordinator.

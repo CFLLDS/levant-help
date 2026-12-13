@@ -75,3 +75,6 @@ nav:
       - Ask the assistant: households-and-visits/case-assistant.md
       - End a case: households-and-visits/end-a-case.md
       - Quick answers: households-and-visits/quick-answers.md
+  - Signing in:
+      - signing-in/index.md
+      - Set up your sign-in app: signing-in/sign-in-app.md
