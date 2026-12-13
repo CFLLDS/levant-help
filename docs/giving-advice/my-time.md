@@ -115,6 +115,18 @@ Weeks waiting for you are listed at the top of your own My time page, under **We
 
 You cannot change an adviser's lines, and you cannot approve your own week.
 
+## How your time is used
+
+Once your week is approved, your time is added to the programme's reports. Nobody else's hours are shown to you, and yours are not shown to other advisers.
+
+The reports show:
+
+- **time by kind of work for each funder**, such as visits, calls and travel
+- **time for each household**: the timed calls, the calls that were not timed (at 10 or 3 minutes), and the visit time you confirmed
+- **calls by what they were for**, with the average length of a timed call of each kind
+
+The more calls you time on the call card, and the more often you say what a call was for, the more of these figures are measured rather than estimated. See [Time the call](../households-and-visits/my-calls-today.md#time-the-call).
+
 ## Quick answers
 
 **Nothing is suggested.** If the page says it could not read the diary and the call log, add your time by hand or try again later. Otherwise there were no visits or calls with your name on them that day.

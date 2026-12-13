@@ -19,7 +19,7 @@ A household does not appear while it is on a check (see [Greyed-out households](
 1. Select **Copy ref** next to the Charitylog reference, and find the client in Charitylog.
 2. Read any yellow notes on the card first. For example, **Letter came back: check the address on the call.**
 3. Open **What to say** for the call script.
-4. If there is a list headed **AI-suggested talking points — check before using**, treat it as ideas only. Check each point against what you know before you say it.
+4. If there is a list headed **AI-suggested talking points: check before using**, treat it as ideas only. Check each point against what you know before you say it.
 5. **Visit brief** opens a one-page summary of the home, useful if you book a visit.
 6. Ring the client. If the card shows a phone number, you can tap it to ring. Otherwise ring from Charitylog.
 
@@ -33,6 +33,20 @@ The card times each call, so your time on calls is measured rather than guessed.
 - Started it by mistake? Select **Stop timer**, then **Clear**.
 
 After you save, the card shows the call length. If you forget to start the timer, the call is still saved, just without a length. If the timer has been left running for hours, the reading is not used and the card tells you so; the call is still saved.
+
+## Say what the call was for
+
+Before you save, choose **What the call was for**:
+
+| Choose | When |
+|---|---|
+| **First contact** | The first time we speak with them, or try to |
+| **Assessment by phone** | You are going through their home and bills with them on the phone |
+| **Follow-up** | Checking in after advice, a visit or a call back |
+| **Chasing a referral** | Finding out what happened with a referral we made for them |
+| **Other** | Anything else |
+
+It is optional, and the call is saved either way. Choosing one shows how long each kind of call really takes, which is how the programme proves the time it needs.
 
 ## Record what happened
 
