@@ -83,4 +83,6 @@ Use the controls at the right of the row. The table scrolls sideways if they are
 
 When a wrong phone number has been corrected in Charitylog, select **Number fixed in Charitylog**. The household goes back onto the call list.
 
+**Closed – unreachable** isn't in the list. A household is closed that way only after three tries at different times and an approved letter. See [When nobody answers](when-nobody-answers.md).
+
 Every reason is a fixed choice. There is nowhere to type notes, so no health or care details are kept here.
