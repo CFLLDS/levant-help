@@ -45,8 +45,9 @@ nav:
   - Home: index.md
   - Giving advice:
       - giving-advice/index.md
-      - Your portfolios: giving-advice/your-portfolios.md
+      - "Today: your calls for the day": giving-advice/today.md
       - Who to contact first: giving-advice/who-to-contact-first.md
+      - Your portfolios: giving-advice/your-portfolios.md
       - The advice file: giving-advice/the-advice-file.md
       - Prepare for a call or visit: giving-advice/prepare-for-a-call.md
       - Make contact: giving-advice/make-contact.md
@@ -78,4 +79,7 @@ nav:
       - Quick answers: households-and-visits/quick-answers.md
   - Signing in:
       - signing-in/index.md
+      - Sign in with an emailed link: signing-in/email-link.md
+      - Sign in with a texted link: signing-in/text-link.md
+      - When a sign-in link does not work: signing-in/link-problems.md
       - Set up your sign-in app: signing-in/sign-in-app.md
