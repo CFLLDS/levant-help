@@ -1,25 +1,23 @@
 # Who to contact first
 
-Open your portfolio with **Sort** set to **Severity**. Then work down in this order.
+**Page: Today**
 
-## 1. Red welfare flags
+You do not have to work out the order yourself. **Today** already lists every call in order of urgency, across all your portfolios. Start at the top of **Yours**, then work down **Nobody's yet**.
 
-A red flag means **ring them today**. The portal will say "Place a wellbeing call today and log the outcome. Energy actions can wait."
+For how the page works, see [Today: your calls for the day](today.md). This guide explains why the order is what it is, and what to do for each kind of call.
 
-- Use **Contact** to phone. A text is not enough, and the portal will not let you send one.
+## 1. Welfare
+
+These rows carry a CALL plate. A plate is the small coloured label at the start of a row.
+
+A red welfare flag means ring them today. The Call tab will say "Place a wellbeing call today and log the outcome. Energy actions can wait."
+
+- Select **Call** on the row to open the household. Then use **Contact** to phone. A text is not enough, and the portal will not let you send one.
 - The call is about how the person is. Leave tariffs and bills for another day.
-- [Record the call](record-what-happened.md) as soon as you put the phone down.
+- Record the call on the **After the call** bar as soon as you put the phone down. See [Record what happened](record-what-happened.md).
+- A home with a red flag has no **Not today** button. It cannot be put off until tomorrow.
 
-## 2. Welfare flags that are past the target
-
-The line under the portfolio totals names any household whose flag has been open longer than the response target with no call or visit logged. These come next, oldest first.
-
-!!! note "Stale feeds come first in the list"
-    A household whose readings have stopped shows **No data for N days** and is sorted above welfare flags. A second line under the totals names these: **"… households with a stale feed."** Their welfare reading describes the last day data arrived, not today. **Check the supply before calling**, and say on the call that the portal cannot currently see the home.
-
-## 3. Other welfare flags
-
-Read the sentence on the card. Typical reasons are:
+Other welfare rows are less urgent, but still come first. Typical reasons are:
 
 - the daily routine has changed and no longer matches the home's usual pattern
 - electricity use is well above or well below what is normal for this home
@@ -27,27 +25,62 @@ Read the sentence on the card. Typical reasons are:
 
 None of these means something is wrong. They mean it is worth a friendly call.
 
-Before you ring, open the advice file and check two things:
+A row may say the welfare flag is past its target. That means it has been open longer than your programme allows with no call or visit logged. Ring these before newer flags.
 
-- **Is data still arriving?** If the file says no readings are arriving, the flag shows the last known state. Say so on the call, and check the supply.
-- **Has someone confirmed they are away?** See [Time away](time-away.md).
+Before you ring, open the household and check two things.
 
-## 4. High usage
+- Is data still arriving? If the file says no readings are arriving, the flag shows the last known state. Say so on the call, and check the supply.
+- Has someone confirmed they are away? See [Time away](time-away.md).
 
-These households are using a lot more than similar homes nearby, or more than they used to. It can point to electric heating, a faulty appliance, or simply a full house. Approach it as a supportive conversation, never as a complaint about their usage.
+## 2. Call backs due
 
-## 5. Tariff and Needs data
+These rows carry a RING plate. They are calls you or a colleague agreed to make on a set day, and homes that did not answer last time. The row shows the day the call was due.
 
-- **Tariff** households may have a cheaper option, a fixed deal ending, or a tariff nobody has confirmed. Read the Call tab before you raise it. These can wait for a routine call.
-- **Needs data** households have readings running behind, or have only just joined. There is nothing to act on from the data yet. If readings have stopped altogether, check the supply.
+## 3. Meter and supply faults
 
-## 6. Settled households
+These rows carry a SUPPLY plate. No readings are arriving, or the meter has gaps.
 
-Nothing needs you today. Use quieter time to work through settled households that have not had a call or visit this quarter.
+- The portal cannot see how the home is doing. Any welfare reading is the last known state, not today's.
+- Check the supply before calling. Say on the call that the portal cannot currently see the home.
+- If the household's file says the resident's supplier must fix the meter, pass that on. See [Meter fault notices](the-advice-file.md#meter-fault-notices).
+
+## 4. Outreach calls, other calls due and referral checks
+
+These are Energy Confidence calls: a first call after a letter, a visit to confirm, or a check on a referral you made. Select **Open** on the row. See [Ring today's households](../households-and-visits/my-calls-today.md).
+
+## 5. 90-day follow-ups
+
+About 90 days after advice was first given, the home comes back for one follow-up call. Ask what has changed since the advice. The Call tab shows a card headed **90 days on** with what to ask.
+
+## 6. Deals ending and tariffs
+
+These rows carry a TARIFF plate. A fixed deal is ending, or nobody has confirmed the tariff. Read the Call tab before you raise it. These can wait until the more urgent calls are done.
+
+## 7. Winter checks
+
+These rows carry a WINTER plate. The home has always been heated at a low level, so the welfare checks do not flag it. It is worth one visit or call each winter. Log the call and the row clears.
+
+## 8. High usage
+
+These rows carry a USAGE plate. The household is using a lot more than similar homes nearby, or more than it used to. It can point to electric heating, a faulty appliance, or simply a full house. Approach it as a supportive conversation, never as a complaint about their usage.
+
+## Homes that are not on Today
+
+A home with a CLEAR plate has nothing to act on, so it is not on Today. Use quieter time to ring settled households that have not had a call or visit this quarter. Find them on the portfolio page. See [Your portfolios](your-portfolios.md).
+
+## If you cannot ring someone today
+
+- Select **Not today** on the row. The home comes back tomorrow, and nothing is logged.
+- If you rang and nobody answered, record **No answer** on the **After the call** bar. The home comes back the next working day.
+- After three unanswered calls in a row, Today suggests a letter or a visit.
 
 ## When cold weather is forecast
 
-The portfolio may show **Cold weather is forecast.** with texts ready to send. Sending them takes one click and only reaches residents who agreed to texts. Households with a red flag are left off the list, so phone them. See [Cold-weather texts](your-portfolios.md#cold-weather-texts).
+A portfolio page may show a **Cold weather** row with texts ready to send. Sending them only reaches residents who agreed to texts. Households with a red flag are left off the list, so phone them. See [Cold-weather texts](your-portfolios.md#cold-weather-texts).
 
 !!! tip "When the meter cannot watch a home"
     Some advice files say the meter cannot watch the household. This is common where solar panels or a battery cover the home during the day. Nothing is wrong with the home, but the portal cannot raise a reliable welfare flag for it. Rely on regular contact for those households.
+
+---
+
+Checked against the portal on 27 December 2026.

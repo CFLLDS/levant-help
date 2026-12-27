@@ -1,5 +1,7 @@
 # The assistant and support
 
+This video was recorded before the 28 November 2026 redesign, so the screens in it look different. The written steps on this page are the current ones.
+
 <figure class="help-video">
   <video controls preload="none" playsinline poster="../../assets/video/clip-05-ask-the-assistant.jpg">
     <source src="../../assets/video/clip-05-ask-the-assistant.mp4" type="video/mp4">
@@ -20,16 +22,16 @@
 
 The **Assistant** button sits at the bottom right of every portal page.
 
-- On a portfolio page it answers across all your households, for example "Which households need attention this week?"
+- Outside an advice file it answers across all your households, for example "Which households need attention this week?"
 - Inside an advice file it answers about that household, for example "What can I tell this customer on this call?" or "Summarise what changed since the last contact."
 
 Select one of the suggested questions or type your own, then select **Ask**.
 
 Three things to know:
 
-- **It assists only.** It never contacts residents and never changes a record.
-- **Every question is logged to your name.** Ask it the way you would ask a colleague, and do not type in anything about a resident that is not already on their file.
-- **You decide.** It can be wrong. Check what it says against the advice file before you act on it or repeat it.
+- It assists only. It never contacts residents and never changes a record.
+- Every question is logged to your name. Ask it the way you would ask a colleague, and do not type in anything about a resident that is not already on their file.
+- You decide. It can be wrong. Check what it says against the advice file before you act on it or repeat it.
 
 ### Reading an answer
 
@@ -42,22 +44,39 @@ Three things to know:
 
 ## Help and support
 
-Select **Support** at the top right of a portfolio page. A help page opens and a chat window appears at the bottom right of your screen. You can ask how to use the portal, how to read an advice file, or what a figure means.
+1. Open a portfolio. See [Your portfolios](your-portfolios.md).
+2. Select **Support** at the top right of the green band.
+
+A help page opens, headed **How can we help?** A chat window appears at the bottom right of your screen. You can ask how to use the portal, how to read an advice file, or what a figure means.
 
 The Support page also has:
 
-- **Guides for every screen**: links to this help centre, including **Giving advice**, **Households and visits** and the **Course map**.
+- **Guides for every screen**: links to this help centre, including **Giving advice**, **Households and visits** and the **Course map**. They open in a new tab.
 - **The energy awareness manual**: a reminder of which elements of your Level 3 manual cover tariffs and fuel costs, heating controls, help with measures, and damp and cold homes.
-- **Prefer a person?**: a reminder that you can always contact your usual contact directly.
+- **Prefer a person?**: a reminder that you can always reach your usual Levant contact directly.
 
 If the chat does not load, or you would rather talk to a person, contact your programme coordinator. The assistant is there to save you a step, not to replace them.
+
+## Support mode
+
+Support mode puts a link to the matching guide beside each tab of an advice file. The switch is under the tabs of any household. See [Support mode](index.md#support-mode-your-guide-on-the-page).
+
+## Trouble signing in
+
+The sign-in page has a link, **Talk to us**, for when you cannot get in. See [When a sign-in link does not work](../signing-in/link-problems.md).
 
 ## Common messages
 
 | Message | What to do |
 |---|---|
-| "Working out this home's figures" | Wait. It can take up to 30 seconds |
+| "Working out this home's figures. This can take up to 30 seconds." | Wait |
 | "You don't have access to this" | Ask your coordinator to add the household to your access. Signing in again will not help |
 | "Readings are delayed on our side since..." | Our overnight update has not run. The homes are not at fault and keep their last status. Follow the wording in the banner |
-| "Check-in texting isn't switched on yet" | Texting has not been set up for your organisation. Phone in its place |
-| "Blocked: a red welfare flag needs a call" | Use **Contact** and ring the household |
+| "Not sent. Check-in texting is not switched on yet." | Texting has not been set up for your organisation. Phone in its place |
+| "Not sent. This household has a red welfare flag, so it needs a phone call, not a text." | Use **Contact** and ring the household |
+| "Blocked: a red welfare flag needs a call, not a resident summary." | Use **Contact** and ring the household. The resident summary waits |
+| "Couldn't load this view" | Select **Try again**. If it keeps happening, tell your programme coordinator |
+
+---
+
+Checked against the portal on 27 December 2026.
